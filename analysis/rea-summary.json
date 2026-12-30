@@ -1,0 +1,18 @@
+{
+  "top_keys": [
+    "artifacts",
+    "captures",
+    "environments",
+    "evidence_format",
+    "providers",
+    "records",
+    "scenarios",
+    "unknowns"
+  ],
+  "normalized_keys": [],
+  "scripts": [],
+  "resources": [],
+  "storage_keys": null,
+  "console_events": [],
+  "metadata_dom_urls": null
+}

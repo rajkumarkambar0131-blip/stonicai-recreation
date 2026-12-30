@@ -1,0 +1,1484 @@
+{
+  "title": "Stonic AI \u2014 The AI Character That Lives in Your PC",
+  "url": "https://stonicai.com/",
+  "scrollHeight": 11100,
+  "bodyBg": "rgb(5, 5, 8)",
+  "bodyColor": "rgb(245, 245, 247)",
+  "bodyFont": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0",
+    "description": "Stonic AI is an AI character that lives inside your Windows PC. It talks with you, remembers you, and turns your desktop into a cinematic sci-fi world.",
+    "og:type": "website",
+    "og:url": "https://stonicai.com/",
+    "og:title": "Stonic AI \u2014 The AI Character That Lives in Your PC",
+    "og:description": "Stonic AI is an AI character that lives inside your Windows PC. It talks with you, remembers you, and turns your desktop into a cinematic sci-fi world.",
+    "og:image": "https://stonicai.com/og-image.jpg",
+    "og:site_name": "Stonic AI",
+    "og:locale": "en_US",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Stonic AI \u2014 The AI Character That Lives in Your PC",
+    "twitter:description": "Stonic AI is an AI character that lives inside your Windows PC. It talks with you, remembers you, and turns your desktop into a cinematic sci-fi world.",
+    "twitter:image": "https://stonicai.com/og-image.jpg",
+    "author": "Stonic AI",
+    "application-name": "Stonic AI",
+    "theme-color": "#000000",
+    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+  },
+  "stylesheetUrls": [
+    "https://stonicai.com/assets/index-6d0epMGa.css"
+  ],
+  "cssVars": {
+    "--dark-bg": "#050508",
+    "--surface-1": "rgba(255, 255, 255, .02)",
+    "--surface-2": "rgba(255, 255, 255, .04)",
+    "--surface-3": "rgba(255, 255, 255, .07)",
+    "--border-subtle": "rgba(255, 255, 255, .06)",
+    "--border-medium": "rgba(255, 255, 255, .1)",
+    "--border-strong": "rgba(255, 255, 255, .16)",
+    "--text-primary": "#f5f5f7",
+    "--text-secondary": "#a1a1a6",
+    "--text-muted": "#86868b",
+    "--accent-gold": "#d4a853",
+    "--accent-gold-soft": "rgba(212, 168, 83, .15)",
+    "--accent-blue": "#5b8def",
+    "--accent-blue-soft": "rgba(91, 141, 239, .1)",
+    "--accent-cta": "#ff6600",
+    "--radius-lg": "1.25rem",
+    "--radius-xl": "1.75rem",
+    "--radius-2xl": "2.25rem",
+    "--ease-out-expo": "cubic-bezier(.16, 1, .3, 1)",
+    "--ease-apple": "cubic-bezier(.4, 0, .2, 1)"
+  },
+  "loadedFonts": [],
+  "topColors": [
+    [
+      "rgb(255, 255, 255)",
+      720
+    ],
+    [
+      "rgb(251, 191, 36)",
+      184
+    ],
+    [
+      "rgb(34, 211, 238)",
+      118
+    ],
+    [
+      "rgba(255, 255, 255, 0.3)",
+      93
+    ],
+    [
+      "rgb(156, 163, 175)",
+      69
+    ],
+    [
+      "rgb(0, 0, 0)",
+      60
+    ],
+    [
+      "rgba(255, 255, 255, 0.4)",
+      27
+    ],
+    [
+      "rgb(107, 114, 128)",
+      24
+    ],
+    [
+      "rgba(255, 255, 255, 0.55)",
+      22
+    ],
+    [
+      "rgb(103, 232, 249)",
+      18
+    ],
+    [
+      "rgba(255, 255, 255, 0.8)",
+      18
+    ],
+    [
+      "rgb(52, 211, 153)",
+      18
+    ],
+    [
+      "rgba(255, 255, 255, 0.1)",
+      16
+    ],
+    [
+      "rgb(209, 213, 219)",
+      14
+    ],
+    [
+      "rgba(255, 255, 255, 0.7)",
+      14
+    ],
+    [
+      "rgb(16, 185, 129)",
+      12
+    ],
+    [
+      "rgb(243, 244, 246)",
+      12
+    ],
+    [
+      "rgb(96, 165, 250)",
+      12
+    ],
+    [
+      "rgb(5, 5, 8)",
+      10
+    ],
+    [
+      "rgba(255, 255, 255, 0.6)",
+      10
+    ]
+  ],
+  "topBgs": [
+    [
+      "rgb(18, 21, 25)",
+      74
+    ],
+    [
+      "rgb(255, 255, 255)",
+      25
+    ],
+    [
+      "rgba(255, 255, 255, 0.03)",
+      23
+    ],
+    [
+      "rgb(10, 10, 10)",
+      18
+    ],
+    [
+      "rgba(6, 182, 212, 0.2)",
+      15
+    ],
+    [
+      "rgba(255, 255, 255, 0.04)",
+      12
+    ],
+    [
+      "rgba(255, 255, 255, 0.02)",
+      11
+    ],
+    [
+      "rgb(0, 0, 0)",
+      8
+    ],
+    [
+      "rgb(34, 211, 238)",
+      7
+    ],
+    [
+      "rgba(255, 255, 255, 0.05)",
+      6
+    ],
+    [
+      "rgba(255, 255, 255, 0.06)",
+      6
+    ],
+    [
+      "rgba(255, 255, 255, 0.07)",
+      6
+    ],
+    [
+      "rgba(255, 255, 255, 0.1)",
+      6
+    ],
+    [
+      "rgba(255, 255, 255, 0.12)",
+      5
+    ],
+    [
+      "rgb(10, 10, 18)",
+      3
+    ],
+    [
+      "rgba(0, 229, 255, 0.8)",
+      3
+    ],
+    [
+      "rgb(168, 85, 247)",
+      3
+    ],
+    [
+      "rgba(16, 185, 129, 0.1)",
+      3
+    ],
+    [
+      "rgb(5, 5, 8)",
+      2
+    ],
+    [
+      "rgba(212, 168, 83, 0.1)",
+      2
+    ]
+  ],
+  "topFonts": [
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 16px | 400 | 24px | -0.16px",
+      1009
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 10px | 700 | 15px | -0.16px",
+      63
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 9px | 400 | 9px | -0.16px",
+      61
+    ],
+    [
+      "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" | 16px | 400 | 24px | normal",
+      51
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 14px | 400 | 21px | -0.16px",
+      27
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 12px | 700 | 16px | -0.16px",
+      18
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 10px | 400 | 15px | -0.16px",
+      18
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 14px | 300 | 22.75px | -0.16px",
+      18
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 9px | 700 | 13.5px | 0.45px",
+      18
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 7.5px | 400 | 7.5px | -0.16px",
+      13
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 13px | 600 | 19.5px | -0.325px",
+      12
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 9px | 700 | 13.5px | -0.16px",
+      12
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 15px | 300 | 24.375px | -0.16px",
+      10
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 16px | 600 | 24px | -0.4px",
+      9
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 15px | 400 | 24.375px | -0.16px",
+      9
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 15px | 600 | 22.5px | -0.15px",
+      9
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 62px | 600 | 65.1px | -2.48px",
+      7
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 10px | 700 | 15px | 1.5px",
+      7
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 17px | 600 | 28px | -0.17px",
+      6
+    ],
+    [
+      "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif | 11px | 400 | 16.5px | -0.16px",
+      6
+    ]
+  ],
+  "topRadii": [
+    [
+      "9999px",
+      133
+    ],
+    [
+      "4px",
+      76
+    ],
+    [
+      "16px",
+      32
+    ],
+    [
+      "3px",
+      9
+    ],
+    [
+      "6px",
+      5
+    ],
+    [
+      "12px",
+      5
+    ],
+    [
+      "32px",
+      4
+    ],
+    [
+      "980px",
+      3
+    ],
+    [
+      "5px 5px 0px 0px",
+      3
+    ],
+    [
+      "0px 0px 6px 6px",
+      2
+    ],
+    [
+      "48px",
+      1
+    ],
+    [
+      "14px 14px 0px 0px",
+      1
+    ],
+    [
+      "5px",
+      1
+    ],
+    [
+      "2px",
+      1
+    ],
+    [
+      "3px 3px 16px 16px",
+      1
+    ]
+  ],
+  "headings": [
+    {
+      "tag": "H1",
+      "text": "It's an\nemotional character\nthat lives inside\nthe system.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "62px",
+      "weight": "600",
+      "lineHeight": "65.1px",
+      "letterSpacing": "-2.48px",
+      "color": "rgba(0, 0, 0, 0)",
+      "top": 244
+    },
+    {
+      "tag": "H2",
+      "text": "Meet Stonic.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "72px",
+      "weight": "500",
+      "lineHeight": "72px",
+      "letterSpacing": "-1.8px",
+      "color": "rgb(255, 255, 255)",
+      "top": 1120
+    },
+    {
+      "tag": "H2",
+      "text": "Meet the mind you talk to.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "48px",
+      "weight": "500",
+      "lineHeight": "48px",
+      "letterSpacing": "-1.2px",
+      "color": "rgb(255, 255, 255)",
+      "top": 2351
+    },
+    {
+      "tag": "H2",
+      "text": "Hold one key. Talk from any app.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "48px",
+      "weight": "500",
+      "lineHeight": "48px",
+      "letterSpacing": "-1.2px",
+      "color": "rgb(255, 255, 255)",
+      "top": 3057
+    },
+    {
+      "tag": "H2",
+      "text": "Three things for you, every day.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "48px",
+      "weight": "500",
+      "lineHeight": "48px",
+      "letterSpacing": "-1.2px",
+      "color": "rgb(255, 255, 255)",
+      "top": 3948
+    },
+    {
+      "tag": "H3",
+      "text": "YOUR WORLD",
+      "font": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "18px",
+      "letterSpacing": "1.92px",
+      "color": "rgb(0, 229, 255)",
+      "top": 3811
+    },
+    {
+      "tag": "H2",
+      "text": "Stonic, in your pocket.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "48px",
+      "weight": "500",
+      "lineHeight": "48px",
+      "letterSpacing": "-1.2px",
+      "color": "rgb(255, 255, 255)",
+      "top": 4790
+    },
+    {
+      "tag": "H3",
+      "text": "This isn't a feature list.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "60px",
+      "weight": "500",
+      "lineHeight": "60px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 5581
+    },
+    {
+      "tag": "H2",
+      "text": "They Didn't Buy Software.\nThey Lived It.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "48px",
+      "weight": "700",
+      "lineHeight": "48px",
+      "letterSpacing": "-2.4px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6050
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6404
+    },
+    {
+      "tag": "H4",
+      "text": "Zain A.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6404
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6404
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6404
+    },
+    {
+      "tag": "H4",
+      "text": "Zain A.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6404
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6404
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6408
+    },
+    {
+      "tag": "H4",
+      "text": "Zain A.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6408
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6408
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6715
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6715
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6715
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6715
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6715
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6715
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6718
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6718
+    },
+    {
+      "tag": "H4",
+      "text": "Verified User",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "12px",
+      "weight": "700",
+      "lineHeight": "16px",
+      "letterSpacing": "-0.16px",
+      "color": "rgb(255, 255, 255)",
+      "top": 6718
+    },
+    {
+      "tag": "H2",
+      "text": "Own it for lifetime.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "72px",
+      "weight": "900",
+      "lineHeight": "73.44px",
+      "letterSpacing": "-3.6px",
+      "color": "rgb(255, 255, 255)",
+      "top": 7403
+    },
+    {
+      "tag": "H3",
+      "text": "LIFETIME LICENCE \u00b7 GEN 3",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "13px",
+      "weight": "700",
+      "lineHeight": "19.5px",
+      "letterSpacing": "2.08px",
+      "color": "rgb(147, 197, 253)",
+      "top": 7234
+    },
+    {
+      "tag": "H3",
+      "text": "Stonic Cloud",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "24px",
+      "weight": "700",
+      "lineHeight": "32px",
+      "letterSpacing": "-0.6px",
+      "color": "rgb(255, 255, 255)",
+      "top": 8079
+    },
+    {
+      "tag": "H2",
+      "text": "Behind Stonic AI",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "48px",
+      "weight": "700",
+      "lineHeight": "48px",
+      "letterSpacing": "-2.4px",
+      "color": "rgb(255, 255, 255)",
+      "top": 8452
+    },
+    {
+      "tag": "H2",
+      "text": "Common Questions",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "36px",
+      "weight": "700",
+      "lineHeight": "40px",
+      "letterSpacing": "-0.9px",
+      "color": "rgb(255, 255, 255)",
+      "top": 9419
+    },
+    {
+      "tag": "H3",
+      "text": "ABOUT STONIC",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "13px",
+      "weight": "600",
+      "lineHeight": "19.5px",
+      "letterSpacing": "1.82px",
+      "color": "rgba(255, 255, 255, 0.6)",
+      "top": 9542
+    },
+    {
+      "tag": "H3",
+      "text": "LIFETIME AND CLOUD",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "13px",
+      "weight": "600",
+      "lineHeight": "19.5px",
+      "letterSpacing": "1.82px",
+      "color": "rgba(255, 255, 255, 0.6)",
+      "top": 9809
+    },
+    {
+      "tag": "H3",
+      "text": "PAYMENTS AND SUPPORT",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "13px",
+      "weight": "600",
+      "lineHeight": "19.5px",
+      "letterSpacing": "1.82px",
+      "color": "rgba(255, 255, 255, 0.6)",
+      "top": 10077
+    },
+    {
+      "tag": "H2",
+      "text": "Your desktop is waiting.",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "36px",
+      "weight": "600",
+      "lineHeight": "40px",
+      "letterSpacing": "-0.792px",
+      "color": "rgb(245, 245, 247)",
+      "top": 10421
+    },
+    {
+      "tag": "H4",
+      "text": "PRODUCT",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "11px",
+      "weight": "700",
+      "lineHeight": "16.5px",
+      "letterSpacing": "1.65px",
+      "color": "rgb(107, 114, 128)",
+      "top": 10642
+    },
+    {
+      "tag": "H4",
+      "text": "FEATURES",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "11px",
+      "weight": "700",
+      "lineHeight": "16.5px",
+      "letterSpacing": "1.65px",
+      "color": "rgb(107, 114, 128)",
+      "top": 10642
+    },
+    {
+      "tag": "H4",
+      "text": "RESOURCES",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "11px",
+      "weight": "700",
+      "lineHeight": "16.5px",
+      "letterSpacing": "1.65px",
+      "color": "rgb(107, 114, 128)",
+      "top": 10642
+    },
+    {
+      "tag": "H4",
+      "text": "COMPANY",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "11px",
+      "weight": "700",
+      "lineHeight": "16.5px",
+      "letterSpacing": "1.65px",
+      "color": "rgb(107, 114, 128)",
+      "top": 10642
+    },
+    {
+      "tag": "H4",
+      "text": "LEGAL",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "size": "11px",
+      "weight": "700",
+      "lineHeight": "16.5px",
+      "letterSpacing": "1.65px",
+      "color": "rgb(107, 114, 128)",
+      "top": 10642
+    }
+  ],
+  "links": [
+    {
+      "text": "STONIC AI",
+      "href": "/",
+      "inHeader": true,
+      "inFooter": false
+    },
+    {
+      "text": "About",
+      "href": "/about",
+      "inHeader": true,
+      "inFooter": false
+    },
+    {
+      "text": "Pricing",
+      "href": "/pricing",
+      "inHeader": true,
+      "inFooter": false
+    },
+    {
+      "text": "Download",
+      "href": "/download",
+      "inHeader": true,
+      "inFooter": false
+    },
+    {
+      "text": "Blog",
+      "href": "/blog",
+      "inHeader": true,
+      "inFooter": false
+    },
+    {
+      "text": "Guide",
+      "href": "/guide",
+      "inHeader": true,
+      "inFooter": false
+    },
+    {
+      "text": "Contact",
+      "href": "/contact",
+      "inHeader": true,
+      "inFooter": false
+    },
+    {
+      "text": "Sign in",
+      "href": "/account",
+      "inHeader": true,
+      "inFooter": false
+    },
+    {
+      "text": "Download for Windows",
+      "href": "/download",
+      "inHeader": false,
+      "inFooter": false
+    },
+    {
+      "text": "SEE PLANS",
+      "href": "/cloud",
+      "inHeader": false,
+      "inFooter": false
+    },
+    {
+      "text": "Full terms",
+      "href": "/terms#licence",
+      "inHeader": false,
+      "inFooter": false
+    },
+    {
+      "text": "Our story",
+      "href": "/about",
+      "inHeader": false,
+      "inFooter": false
+    },
+    {
+      "text": "Read the full Refund Policy",
+      "href": "/refund",
+      "inHeader": false,
+      "inFooter": false
+    },
+    {
+      "text": "Download for Windows",
+      "href": "/download",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "View Pricing",
+      "href": "/pricing",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "STONIC AI",
+      "href": "/",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "support@stonicai.com",
+      "href": "mailto:support@stonicai.com",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "",
+      "href": "https://whatsapp.com/channel/0029Vb7xmNY9WtBy6r5igW0y",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/inventorusman?igsh=MW1iOGwyNTBnZmc2bw==",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "",
+      "href": "https://youtube.com/@inventorusman?si=P4s8H2lpRQnghJv4",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@inventorusman?_r=1&_t=ZS-94tT8dK1PSG",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Overview",
+      "href": "/",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "AI Character for PC",
+      "href": "/ai-character-for-pc",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Pricing",
+      "href": "/pricing",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Stonic Cloud",
+      "href": "/cloud",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Download",
+      "href": "/download",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Releases",
+      "href": "/releases",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Changelog",
+      "href": "/changelog",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Voice Control",
+      "href": "/features/voice-control",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Everyday Help",
+      "href": "/features/desktop-automation",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Privacy & Control",
+      "href": "/features/offline-private",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Use Cases",
+      "href": "/use-cases",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Compare",
+      "href": "/compare",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Copilot Alternative",
+      "href": "/compare/copilot-alternative",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Cortana Replacement",
+      "href": "/compare/stonic-ai-vs-cortana",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Urdu / Hindi",
+      "href": "/ai-assistant-urdu-hindi",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Android and iPhone",
+      "href": "/blog/stonic-ai-for-android-and-iphone",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Is Stonic AI Free?",
+      "href": "/blog/is-stonic-ai-free",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "About",
+      "href": "/about",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Blog",
+      "href": "/blog",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Guide",
+      "href": "/guide",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Contact",
+      "href": "/contact",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Terms",
+      "href": "/terms",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Privacy",
+      "href": "/privacy",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Refund",
+      "href": "/refund",
+      "inHeader": false,
+      "inFooter": true
+    },
+    {
+      "text": "Delivery",
+      "href": "/delivery",
+      "inHeader": false,
+      "inFooter": true
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Home",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(156, 163, 175)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 13px 600",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "Get Started",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "9999px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 12.4573px 700",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "9999px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "Experience Stonic",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "radius": "9999px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 600",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "VIEW PROOF",
+      "bg": "rgba(16, 185, 129, 0.1)",
+      "color": "rgb(52, 211, 153)",
+      "radius": "6px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 9px 700",
+      "border": "1px solid rgba(16, 185, 129, 0.2)"
+    },
+    {
+      "text": "VIEW PROOF",
+      "bg": "rgba(16, 185, 129, 0.1)",
+      "color": "rgb(52, 211, 153)",
+      "radius": "6px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 9px 700",
+      "border": "1px solid rgba(16, 185, 129, 0.2)"
+    },
+    {
+      "text": "VIEW PROOF",
+      "bg": "rgba(16, 185, 129, 0.1)",
+      "color": "rgb(52, 211, 153)",
+      "radius": "6px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 9px 700",
+      "border": "1px solid rgba(16, 185, 129, 0.2)"
+    },
+    {
+      "text": "GET LIFETIME",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "16px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "MEET THE FOUNDER \u00b7 1:22\nThe journey behind Stonic AI",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "What is Stonic AI?",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "Is Stonic AI a work or business automation tool?",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "What do I need to run it?",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "What is Lifetime?",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "What is Stonic Cloud?",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "Do I need my own AI API key?",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "What payment methods do you accept?",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "What is your refund policy?",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "What support do I get?",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 16px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "Reviews",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(156, 163, 175)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 14px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    },
+    {
+      "text": "FAQ",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(156, 163, 175)",
+      "radius": "0px",
+      "font": "Inter, -apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"SF Pro Text\", \"Segoe UI\", sans-serif 14px 400",
+      "border": "0px solid rgb(229, 231, 235)"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://stonicai.com/logo-mark.webp?v=a22c199f70ec",
+      "alt": "Stonic AI logo",
+      "w": 32,
+      "h": 32,
+      "natW": 32,
+      "natH": 32
+    },
+    {
+      "src": "https://stonicai.com/assets/her-waves-ylpSr2Zz.webp",
+      "alt": "",
+      "w": 1088,
+      "h": 612,
+      "natW": 1280,
+      "natH": 720
+    },
+    {
+      "src": "https://stonicai.com/stonic-interface-2026-11-1200.webp?v=678860a12088",
+      "alt": "Stonic AI 3.1.22 interface: the female character made of light in the center, wired to Memory, Skills, Character and Setting, the Your world panel with three daily picks on the left, the Visual Hub below and the voice chat on the right",
+      "w": 1150,
+      "h": 616,
+      "natW": 1152,
+      "natH": 618
+    },
+    {
+      "src": "https://stonicai.com/stonic-core-2026-11.png",
+      "alt": "Stonic AI core: the female character made of light, speaking, with Memory, Skills, Character and Setting wired into her card",
+      "w": 542,
+      "h": 311,
+      "natW": 0,
+      "natH": 0
+    },
+    {
+      "src": "https://stonicai.com/stonic-mobile-call.png",
+      "alt": "A call on Stonic Remote \u2014 a glowing female character listening, with Mute, Pocket and End buttons",
+      "w": 276,
+      "h": 613,
+      "natW": 0,
+      "natH": 0
+    },
+    {
+      "src": "https://stonicai.com/stonic-demo-thumb.jpg",
+      "alt": "The journey behind Stonic AI",
+      "w": 894,
+      "h": 503,
+      "natW": 0,
+      "natH": 0
+    },
+    {
+      "src": "https://stonicai.com/iu.png",
+      "alt": "Inventor Usman \u2014 Founder of Stonic AI",
+      "w": 36,
+      "h": 36,
+      "natW": 0,
+      "natH": 0
+    },
+    {
+      "src": "https://stonicai.com/logo-mark.webp?v=a22c199f70ec",
+      "alt": "Stonic AI logo",
+      "w": 32,
+      "h": 32,
+      "natW": 32,
+      "natH": 32
+    }
+  ],
+  "videos": [
+    {
+      "src": "https://stonicai.com/assets/her-waves-960-CFQY8AUe.mp4",
+      "poster": "https://stonicai.com/assets/her-waves-ylpSr2Zz.webp",
+      "w": 1131.52001953125,
+      "h": 636.47998046875
+    }
+  ],
+  "sections": [
+    {
+      "tag": "NAV",
+      "id": "",
+      "className": "\n        pointer-events-auto\n        flex items-center justify-between gap-4\n        w-full max-w-[1080px]\n        px-4 py-2 md:px-6 md:py-3\n        r",
+      "top": 24,
+      "height": 56,
+      "bg": "rgba(0, 0, 0, 0.6)",
+      "bgImage": null,
+      "textPreview": "STONIC AI Home About Pricing Download Blog Guide Contact Sign in Get Started"
+    },
+    {
+      "tag": "MAIN",
+      "id": "",
+      "className": "",
+      "top": 0,
+      "height": 10340,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "It's an emotional character that lives inside the system. It talks. It remembers you. It helps around your PC. Download for Windows Free to download. A paid plan is required to use it. INSIDE STONIC Meet Stonic. A charac"
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "className": "relative",
+      "top": 0,
+      "height": 900,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "It's an emotional character that lives inside the system. It talks. It remembers you. It helps around your PC. Download for Windows Free to download. A paid plan is required to use it."
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "className": "relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden pt-[72px] pb-10 md:pt-[84px] [--stage-h:clamp(230px,min(40svh,calc(1",
+      "top": 0,
+      "height": 900,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "It's an emotional character that lives inside the system. It talks. It remembers you. It helps around your PC. Download for Windows Free to download. A paid plan is required to use it."
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "className": "relative",
+      "top": 900,
+      "height": 5002,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "INSIDE STONIC Meet Stonic. A character that lives inside your PC, with a voice, a personality, and a memory of you. A real screenshot from Stonic 3.1.22. Choose your character and her look inside the app. Voice Talk natu"
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "className": "bg-transparent relative overflow-x-clip",
+      "top": 900,
+      "height": 5002,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "INSIDE STONIC Meet Stonic. A character that lives inside your PC, with a voice, a personality, and a memory of you. A real screenshot from Stonic 3.1.22. Choose your character and her look inside the app. Voice Talk natu"
+    },
+    {
+      "tag": "HEADER",
+      "id": "",
+      "className": "flex items-center gap-2 px-5 pt-4",
+      "top": 3790,
+      "height": 44,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "YOUR WORLD"
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "className": "container mx-auto px-4 mb-10 md:mb-16",
+      "top": 5998,
+      "height": 305,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "FROM PEOPLE WHO RUN IT They Didn't Buy Software. They Lived It. Ratings submitted from inside the app, plus direct messages. Click \"View Proof\" to see the original screens. 4.5 / 5 25 in-app ratings since Nov 2026 88% ra"
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "className": "relative overflow-hidden",
+      "top": 7051,
+      "height": 1299,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "Own it for lifetime. One payment, and the software is yours. Run the AI on your own API keys, or add Stonic Cloud monthly. EDITION Stonic AI Gen 3 PAYMENT One-time RENEWALS None LIFETIME LICENCE \u00b7 GEN 3 BEST VALUE $79 on"
+    },
+    {
+      "tag": "SECTION",
+      "id": "pricing",
+      "className": "py-32 bg-transparent relative overflow-hidden",
+      "top": 7051,
+      "height": 1299,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "Own it for lifetime. One payment, and the software is yours. Run the AI on your own API keys, or add Stonic Cloud monthly. EDITION Stonic AI Gen 3 PAYMENT One-time RENEWALS None LIFETIME LICENCE \u00b7 GEN 3 BEST VALUE $79 on"
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "className": "relative",
+      "top": 8350,
+      "height": 915,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "THE FOUNDER Behind Stonic AI Meet the founder, and the vision that brought it to life. MEET THE FOUNDER \u00b7 1:22 The journey behind Stonic AI Inventor Usman Founder of Stonic AI Our story"
+    },
+    {
+      "tag": "SECTION",
+      "id": "founder",
+      "className": "relative z-10 pt-6 md:pt-10 pb-20 md:pb-28",
+      "top": 8350,
+      "height": 915,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "THE FOUNDER Behind Stonic AI Meet the founder, and the vision that brought it to life. MEET THE FOUNDER \u00b7 1:22 The journey behind Stonic AI Inventor Usman Founder of Stonic AI Our story"
+    },
+    {
+      "tag": "SECTION",
+      "id": "",
+      "className": "relative",
+      "top": 9265,
+      "height": 1075,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "FAQ Common Questions Everything to know before you buy. ABOUT STONIC What is Stonic AI? A sci-fi AI character that lives on your Windows PC. It talks with you in a natural voice, remembers you, and has the personality yo"
+    },
+    {
+      "tag": "SECTION",
+      "id": "faq",
+      "className": "relative pt-24 pb-12 border-t border-white/[0.04]",
+      "top": 9265,
+      "height": 1075,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "FAQ Common Questions Everything to know before you buy. ABOUT STONIC What is Stonic AI? A sci-fi AI character that lives on your Windows PC. It talks with you in a natural voice, remembers you, and has the personality yo"
+    },
+    {
+      "tag": "FOOTER",
+      "id": "",
+      "className": "relative z-10 bg-transparent",
+      "top": 10340,
+      "height": 760,
+      "bg": "rgba(0, 0, 0, 0)",
+      "bgImage": null,
+      "textPreview": "Your desktop is waiting. Download free. Unlock it once with Lifetime, and live in 2070. Download for Windows View Pricing STONIC AI An AI character that lives inside your Windows PC. It listens, talks back, remembers you"
+    }
+  ],
+  "fullText": "STONIC AI\nHome\nAbout\nPricing\nDownload\nBlog\nGuide\nContact\nSign in\nGet Started\nIt's an\nemotional character\nthat lives inside\nthe system.\n\nIt talks. It remembers you. It helps around your PC.\n\nDownload for Windows\n\nFree to download. A paid plan is required to use it.\n\nINSIDE STONIC\nMeet Stonic.\n\nA character that lives inside your PC, with a voice, a personality, and a memory of you.\n\nA real screenshot from Stonic 3.1.22. Choose your character and her look inside the app.\n\nVoice\n\nTalk naturally. It answers like someone, not something.\n\nSystem Core\n\nMemory, character and skills, visibly alive.\n\nCharacters\n\nAn assistant, a mentor, a best friend, or your own.\n\nTHE CHARACTER\nMeet the mind you talk to.\n\nThis is Stonic's living core: the character you talk to. Hit Start AI, say something, and watch it think. Four circuits shape who it is:\n\nMemory: it remembers you. Your name, your day, the things you care about\nSkills: the everyday things it can do for you on your PC, when you ask\nCharacter: who it is. An assistant, a mentor, a best friend, or one you create\nSettings: full control over how it listens, thinks and behaves\nPUSH-TO-TALK\nHold one key. Talk from any app.\n\nHold the key below Esc, say what's on your mind, and let go. Stonic answers right away, while you stay in whatever you're doing.\n\nOne key that works in every app. Prefer another? Pick Ctrl + Space, Ctrl + ` or Insert.\nA small bar at the top of your screen keeps Stonic close, and steps aside during your calls.\nLike hands-free better? Switch back to a normal conversation anytime.\nEsc\nF1\nF2\nF3\nF4\nF5\nF6\nF7\nF8\nF9\nF10\nF11\nF12\n`\n1\n2\n3\n4\n5\n6\n7\n8\n9\n0\n-\n=\n\u232b\nTab\nQ\nW\nE\nR\nT\nY\nU\nI\nO\nP\n[\n]\n\\\nCaps\nA\nS\nD\nF\nG\nH\nJ\nK\nL\n;\n'\nEnter\nShift\nZ\nX\nC\nV\nB\nN\nM\n,\n.\n/\nShift\nCtrl\nFn\nWin\nAlt\nAlt\nCtrl\n\u25c0\n\u25b6\n\nTry it: press and hold the ` key.\n\nYOUR WORLD\nThree things for you, every day.\n\nOnce a day, Stonic reads what it remembers about you, searches the web for the things you care about, and leaves you three short picks with a summary.\n\nPicked from your memories, found on the web today.\nThree short labels and one clear summary. Never random news.\nTap one, and talk about it with Stonic.\n\nRuns on your AI engine: Stonic Cloud, or your own API key with web search.\n\nYOUR WORLD\n\nWednesday, December 30\n\nGetting today\u2019s picks ready\n\nThis takes about a minute.\n\nSTONIC REMOTE\nStonic, in your pocket.\n\nStep out, pop in your earbuds, and keep the conversation going. Call Stonic from your phone \u2014 the same character, the same voice, while your PC is on.\n\nAT HOME\nANYWHERE\n\nHow to get it\n\n1\nDownload Stonic on your PC and sign in\n2\nOpen Settings \u2192 Stonic Remote\n3\nScan the QR code with your phone\n\nWorks while your PC is on and Stonic is open, signed in to the same account. Keep the call screen open on your phone.\n\nCall your character\n\nMale or female \u2014 each in its own voice.\n\nThis isn't a feature list.\n\nIt's the closest thing to having a sci-fi AI of your own inside your PC.\n\nExperience Stonic\nFROM PEOPLE WHO RUN IT\nThey Didn't Buy Software.\nThey Lived It.\n\nRatings submitted from inside the app, plus direct messages. Click \"View Proof\" to see the original screens.\n\n4.5\n/ 5\n25 in-app ratings since Nov 2026\n88% rated 4\u2605 or higher\nVerified User\n\nWindows \u00b7 v3.1.20\n\n\"Stonic AI ka experience bohat achha hai. stonic ai ki awaz aur andaz kaafi natural lagta hai, aur computer par kaam karna asaan ho gaya hai. Aage bhi aise hi improvements chahiye, shukriya.\"\n\nIN-APP\nZA\nZain A.\n\nLahore\n\n11:42 PM\n\n\"Stonic AI feels more like a true assistant than a command-based tool. Its ability to understand intent and execute complex tasks naturally is impressive.\"\n\nVIEW PROOF\nWHATSAPP\nVerified User\n\nWindows \u00b7 v3.1.9\n\n\"The app is working perfectly now. Everything is running smoothly and i am very happy with the experience. Great work by the team\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.1.20\n\n\"Stonic AI ka experience bohat achha hai. stonic ai ki awaz aur andaz kaafi natural lagta hai, aur computer par kaam karna asaan ho gaya hai. Aage bhi aise hi improvements chahiye, shukriya.\"\n\nIN-APP\nZA\nZain A.\n\nLahore\n\n11:42 PM\n\n\"Stonic AI feels more like a true assistant than a command-based tool. Its ability to understand intent and execute complex tasks naturally is impressive.\"\n\nVIEW PROOF\nWHATSAPP\nVerified User\n\nWindows \u00b7 v3.1.9\n\n\"The app is working perfectly now. Everything is running smoothly and i am very happy with the experience. Great work by the team\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.1.20\n\n\"Stonic AI ka experience bohat achha hai. stonic ai ki awaz aur andaz kaafi natural lagta hai, aur computer par kaam karna asaan ho gaya hai. Aage bhi aise hi improvements chahiye, shukriya.\"\n\nIN-APP\nZA\nZain A.\n\nLahore\n\n11:42 PM\n\n\"Stonic AI feels more like a true assistant than a command-based tool. Its ability to understand intent and execute complex tasks naturally is impressive.\"\n\nVIEW PROOF\nWHATSAPP\nVerified User\n\nWindows \u00b7 v3.1.9\n\n\"The app is working perfectly now. Everything is running smoothly and i am very happy with the experience. Great work by the team\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.1.26 \u00b7 Voice note\n\n\"Ji feedback aap logon ka bohat\u2026 main kaise aap ko bataun, bohat maza aa raha hai is ko istemal karte hue.\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.1.26\n\n\"sach me mane puri zindgi me esa ai nahi dekha its very cool.\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.0.1\n\n\"I LOVE IT THIS IS VERY AMAZING\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.1.26 \u00b7 Voice note\n\n\"Ji feedback aap logon ka bohat\u2026 main kaise aap ko bataun, bohat maza aa raha hai is ko istemal karte hue.\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.1.26\n\n\"sach me mane puri zindgi me esa ai nahi dekha its very cool.\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.0.1\n\n\"I LOVE IT THIS IS VERY AMAZING\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.1.26 \u00b7 Voice note\n\n\"Ji feedback aap logon ka bohat\u2026 main kaise aap ko bataun, bohat maza aa raha hai is ko istemal karte hue.\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.1.26\n\n\"sach me mane puri zindgi me esa ai nahi dekha its very cool.\"\n\nIN-APP\nVerified User\n\nWindows \u00b7 v3.0.1\n\n\"I LOVE IT THIS IS VERY AMAZING\"\n\nIN-APP\nOwn it for lifetime.\n\nOne payment, and the software is yours.\n\nRun the AI on your own API keys, or add Stonic Cloud monthly.\n\nEDITION\nStonic AI Gen 3\nPAYMENT\nOne-time\nRENEWALS\nNone\nLIFETIME LICENCE \u00b7 GEN 3\nBEST VALUE\n$79\none-time\n\nNo monthly fee. Yours for life.\n\nGET LIFETIME\n\nWHAT YOU OWN\n\nAll future Gen 3 updates included\nNew features, delivered automatically\nUse it on up to 3 PCs\n\nAI FUEL\n\nMonth 1: Stonic Cloud, free ($19 value)\nThen: your own API keys, no limits from us\n\nSUPPORT & COMMUNITY\n\nVIP WhatsApp community for updates & announcements\nDirect WhatsApp support from our team\nStep-by-step API setup video inside the app\nStonic Cloud\nOptional add-on\n\nPrefer not to set up API keys? We run the AI for you on a monthly plan. Your first month is included with the Lifetime Plan.\n\nSEE PLANS\n\nAll plans are Generation 3. Lifetime runs on your own API keys, billed by your provider; the mobile app needs a monthly plan. Full terms\n\nTHE FOUNDER\nBehind Stonic AI\n\nMeet the founder, and the vision that brought it to life.\n\nMEET THE FOUNDER \u00b7 1:22\nThe journey behind Stonic AI\nInventor Usman\nFounder of Stonic AI\nOur story\nFAQ\nCommon Questions\n\nEverything to know before you buy.\n\nABOUT STONIC\nWhat is Stonic AI?\n\nA sci-fi AI character that lives on your Windows PC. It talks with you in a natural voice, remembers you, and has the personality you choose: an assistant, a mentor, a best friend, or one you create. It can also help with everyday things on your PC, like opening apps, playing music or looking something up.\n\nIs Stonic AI a work or business automation tool?\n\nNo. Stonic is an experience: a character you talk to, not a tool you work with. It isn't built for business work, automation or long unattended tasks, and it's not a competitor to ChatGPT, Claude or other AI tools. Keep using those for your work. Stonic is something different.\n\nWhat do I need to run it?\n\nA Windows 10 or Windows 11 PC, an internet connection, and a microphone to talk with it. A standard modern PC runs it smoothly.\n\nLIFETIME AND CLOUD\nWhat is Lifetime?\n\nOne payment of $79. Stonic AI Generation 3 is yours for life on up to 3 PCs, with every Gen 3 update included. Lifetime covers the app, not unlimited Cloud: your first month on Stonic Cloud is free, then the AI runs on your own API keys or a monthly plan.\n\nWhat is Stonic Cloud?\n\nStonic Cloud runs the AI on our servers, so you don't need an API key. It's a monthly add-on for Lifetime owners: Basic ($19) or Power ($49, about 3.5\u00d7 the usage). Every plan, including the free first month, works on all 3 of your Lifetime PCs at the same time. New customers start with Lifetime, which includes the first month of Stonic Cloud for free. Lifetime also includes a small free Stonic Cloud allowance every day: when you have no plan, and when a plan's usage for the month runs out (your free month too). It resets daily, it is not a plan, and its size may change. If you already have a Stonic Cloud plan, nothing changes for you. Every plan has a daily and monthly usage limit, and the app always shows what's left. The mobile app runs on Stonic Cloud, so it needs a plan.\n\nDo I need my own AI API key?\n\nOnly on Lifetime, after your free Cloud month, and only if you want more than the small free Stonic Cloud allowance you get every day. You add your keys in the app, with a step-by-step setup video inside. Your AI provider bills you directly for what you use; we set no limits and never see that usage. On a Stonic Cloud plan you don't need any key, and you can add a Stonic Cloud plan to Lifetime anytime.\n\nPAYMENTS AND SUPPORT\nWhat payment methods do you accept?\n\nLifetime: Card, Bank Transfer, JazzCash, USDT, Binance Pay and Redot Pay. Stonic Cloud plans are paid by card only and renew every month until you cancel. No card? Email support@stonicai.com and we will help. Card payments activate instantly. Other payments activate once we verify them.\n\nWhat is your refund policy?\n\nPlease check before you buy. Lifetime is delivered the moment your payment is confirmed, so it's a final sale. On a monthly plan, a month that has started isn't refundable; cancel anytime and your plan stays active until the end of the paid month. If you can't download, install or sign in, we fix it, and if we can't give you working access, we refund you in full. Duplicate payments are always returned.\n\nRead the full Refund Policy\nWhat support do I get?\n\nLifetime and every plan include WhatsApp support and our VIP WhatsApp community for updates and announcements. You can also email support@stonicai.com.\n\nYour desktop is waiting.\n\nDownload free. Unlock it once with Lifetime, and live in 2070.\n\nDownload for Windows\nView Pricing\nSTONIC AI\n\nAn AI character that lives inside your Windows PC. It listens, talks back, remembers you, and turns your desktop into the kind of interface you\u2019ve only seen in movies.\n\nPunjab, Multan Road, Vehari, Pakistan\nsupport@stonicai.com\nPRODUCT\nOverview\nAI Character for PC\nPricing\nStonic Cloud\nDownload\nReleases\nChangelog\nReviews\nFEATURES\nVoice Control\nEveryday Help\nPrivacy & Control\nRESOURCES\nUse Cases\nCompare\nCopilot Alternative\nCortana Replacement\nUrdu / Hindi\nAndroid and iPhone\nIs Stonic AI Free?\nCOMPANY\nAbout\nBlog\nGuide\nFAQ\nContact\nLEGAL\nTerms\nPrivacy\nRefund\nDelivery\n\n\u00a9 2026 Stonic AI. All rights reserved.\n\nCrafted for Windows 10 & 11\nAll systems operational",
+  "headerHtml": "<header class=\"flex items-center gap-2 px-5 pt-4\"><h3 class=\"font-mono text-[12px] font-bold uppercase tracking-[0.16em] text-[#00e5ff]\">Your world</h3><span class=\"ml-auto grid h-7 w-7 place-items-center rounded-md text-white/35\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"h-3.5 w-3.5 animate-spin [animation-duration:2.4s]\"><path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"></path><path d=\"M21 3v5h-5\"></path><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"></path><path d=\"M8 16H3v5\"></path></svg></span></header>",
+  "footerHtml": "<footer aria-label=\"Stonic AI Footer\" class=\"relative z-10 bg-transparent\"><div class=\"border-t border-white/[0.07]\"><div class=\"container mx-auto px-6 max-w-6xl py-16 md:py-20\"><div class=\"flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8\"><div><h2 class=\"headline-section text-3xl md:text-4xl text-balance mb-3\">Your desktop is waiting.</h2><p class=\"text-body-secondary text-sm md:text-base max-w-md\">Download free. Unlock it once with Lifetime, and live in 2070.</p></div><div class=\"flex flex-col sm:flex-row gap-4 shrink-0\"><a class=\"btn-pill btn-pill-primary\" href=\"/download\" data-discover=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"w-4 h-4\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"></path><polyline points=\"7 10 12 15 17 10\"></polyline><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"></line></svg> Download for Windows</a><a class=\"btn-pill btn-pill-ghost\" href=\"/pricing\" data-discover=\"true\">View Pricing <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"w-4 h-4\"><path d=\"M5 12h14\"></path><path d=\"m12 5 7 7-7 7\"></path></svg></a></div></div></div></div><div class=\"border-t border-white/[0.07]\"><div class=\"container mx-auto px-6 max-w-6xl py-16\"><div class=\"grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8\"><div class=\"md:col-span-4 md:pr-10\"><a class=\"flex items-center gap-2.5 group w-fit\" href=\"/\" data-discover=\"true\"><picture class=\"contents\"><source type=\"image/webp\" srcset=\"/logo-mark.webp?v=a22c199f70ec 128w\" sizes=\"32px\"><img src=\"/logo-mark.png\" alt=\"Stonic AI logo\" class=\"w-8 h-8 object-contain transition-transform group-hover:scale-110\" loading=\"lazy\" decoding=\"async\" width=\"128\" height=\"128\"></picture><span class=\"text-white font-bold text-sm tracking-tight uppercase\">Stonic AI</span></a><p class=\"mt-5 text-[14px] leading-relaxed text-gray-400 max-w-sm\">An AI character that lives inside your Windows PC. It listens, talks back, remembers you, and turns your desktop into the kind of interface you\u2019ve only seen in movies.</p><div class=\"mt-7 space-y-3\"><div class=\"flex items-start gap-2.5\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"w-4 h-4 text-gray-500 mt-0.5 shrink-0\"><path d=\"M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg><span class=\"text-[13px] text-gray-400 leading-relaxed\">Punjab, Multan Road, Vehari, Pakistan</span></div><div class=\"flex items-center gap-2.5\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"w-4 h-4 text-gray-500 shrink-0\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"></rect><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"></path></svg><a href=\"mailto:support@stonicai.com\" class=\"text-[13px] text-gray-400 hover:text-white transition-colors duration-300\">support@stonicai.com</a></div></div><div class=\"mt-7 flex items-center gap-3\"><a href=\"https://whatsapp.com/channel/0029Vb7xmNY9WtBy6r5igW0y\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"WhatsApp\" class=\"w-9 h-9 rounded-full bg-white/[0.04] border border-white/10 flex items-center justify-center text-gray-400 hover:text-[#25D366] hover:border-white/20 transition-all\"><svg class=\"w-4 h-4 fill-current\" viewBox=\"0 0 24 24\"><path d=\"M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.",
+  "svgCount": 187
+}
